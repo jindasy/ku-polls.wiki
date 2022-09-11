@@ -10,6 +10,8 @@ A working web app that displays poll questions, allows a visitor to select a pol
 6. Poll questions are created using the admin interface (no custom interface yet).
 
 ## Milestone
+* Application displays a list of active polls and allows voting on each poll.
+* Application shows total "votes" for each choice in a poll. Results are persistent across restart.
 
 ## Acceptance Criteria
 

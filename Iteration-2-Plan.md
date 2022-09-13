@@ -12,7 +12,8 @@ Improve the navigation and page layout, add an end date for a poll, externalize 
 
 
 ## Milestone
-
+* User can easily return to polls list from any page. Does not need to use browser "Back" button.
+* If a URL of unpublished poll is entered, user is redirected to polls list page.
 
 ## Acceptance Criteria
 1. Application have an end date.

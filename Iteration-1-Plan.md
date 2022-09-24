@@ -25,3 +25,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 8. All code committed to Github on `iteration1` branch and merged into `master`.
 
 ## Retrospective Summary
+
+* What went right: The application can vote and admin can create questions and choices.
+* What went wrong: At first, I forget to work on `iteration1` branch that really important for GitHub flow.
+* How to improve: Don't forget to work on a branch.

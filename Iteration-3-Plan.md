@@ -18,3 +18,5 @@ User must authenticate in order to vote. User who already votes can change their
 5. All code committed to Gtihub on `iteration3` branch and merged into `master`.
 
 ## Retrospective Summary
+What went right: Get polls app that allowed user to vote and edit their vote.
+What went wrong: Takes more time to do than expected.

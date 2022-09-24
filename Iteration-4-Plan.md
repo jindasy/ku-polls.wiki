@@ -15,3 +15,6 @@ Installer can recreate the database and polls app using any database.
 4. All code committed to Gtihub on `iteration4` branch and merged into master.
 
 ## Retrospective Summary
+* What went right: Got polls app that user can create their own database.
+* What went wrong: -
+* How to improve: -

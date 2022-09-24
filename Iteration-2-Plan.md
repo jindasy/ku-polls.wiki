@@ -25,3 +25,5 @@ Improve the navigation and page layout, add an end date for a poll, externalize 
 7. All code committed to Gtihub on `iteration2` branch and merged into `master`.
 
 ## Retrospective Summary
+* What went right: I learn more about HTML and CSS to improve app appearance.
+* What went wrong: Be confused and spent a lot of time for edit view.
